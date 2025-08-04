@@ -1,0 +1,68 @@
+body{
+  margin: 0;
+  background: linear-gradient(to right, #f6d365, #fda085);
+  display: flex;
+  flex-direction: column;
+
+
+}
+.title{
+  font-family: "Irish Grover";
+  margin-left: 20px;
+  font-size: 35px;
+  margin-top: 10px;
+  margin-left: 15px;
+  font-weight: 600;
+  text-shadow: 2px 2px rgb(137, 127, 127);
+  cursor: pointer;
+}
+.title a{
+  text-decoration: none;
+  color: black;
+}
+
+.greeting{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 80px;
+}
+.greeting h1{
+  font-family: "Rhodium Libre";
+  font-size: 50px;
+
+}
+
+.emoji-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 40px;
+  padding: 10px;
+}
+
+.emoji-row img {
+  width: 80px;
+  height: 80px;
+  cursor: pointer;
+  filter: grayscale(50%) opacity(0.5);
+  transition: transform 0.2s, filter 0.2s;
+}
+
+.emoji-row img:hover {
+  transform: scale(1.15);
+  filter: grayscale(0%) opacity(1);
+}
+
+.emoji-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: 'Rhodium Libre', serif;
+  font-size: 18px;
+  color: #333;
+}
+
+

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+  <head>
+    <link rel="stylesheet" href="/general.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+
+
+  
+  </head>
+
+  <body style="background: linear-gradient(to right, #fceabb, #f8b500);;">
+    <div class="logo-container">
+      <a href="/home.html"><img src="/icons/back.png"></a>
+    </div>
+
+    <h1>Current Mood</h1>
+
+    <div class="mood-container js-mood-container">
+      <img src="/emoji/happy.png">  
+      <h2>Happy</h2>
+      <div class="js-current-time current-time"></div>
+
+      <div class="express-label js-express-label">Express below why you feel this way</div>
+
+      <form class="reason-form js-reason-form">
+        <input type="text" placeholder="Feel free to provide some reason." class="reason-input js-input">
+        <button class="js-send-bar">
+          <img src="/icons/send-white.png">
+        </button>
+      </form>
+
+      <div class="display-container js-display-container">
+        <div class="js-quote-display"></div>
+        <button class="js-close-button">
+          <img src="/icons/close.png">
+        </button>
+      </div>
+      
+    </div>
+
+   
+    
+    <script src="/script.js" type="module"></script>
+    <script src="/get-set-quotes/get-quotes.js" type="module"></script>
+
+  </body>
+
+</html>

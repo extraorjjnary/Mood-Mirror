@@ -1,0 +1,161 @@
+body{
+  margin: 0;
+}
+.logo-container{
+  margin-top: 10px;
+  margin-left: 15px;
+}
+.logo-container img{
+  width: 60px;
+}
+h1{
+  font-family: "Patrick Hand", cursive;
+  font-size: 60px;
+  text-align: center; 
+  color: red;
+  text-shadow: 4px 2px black;
+}
+.mood-container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.mood-container img{
+  width: 250px;
+}
+
+
+.mood-container h2{
+  margin: 0;
+  margin-top: 15px;
+  margin-bottom: 10px;
+  font-size: 45px;
+}
+
+.mood-container .current-time{
+  color: rgb(79, 78, 78);
+  font-weight: 600;
+}
+.express-label{
+  margin-top: 30px;
+  font-family: Verdana;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+
+.reason-form{
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  width: 300px;
+  
+} 
+.reason-input {
+  width: 100%;
+  max-width: 300px;
+  padding-left: 8px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  background-color: transparent; 
+  color: black;  
+  border: 1px solid rgba(143, 142, 142, 0.288);
+  box-shadow: 0 1px 8px 3px rgba(0, 0, 0, 0.1);            
+  border-radius: 8px;          
+  outline: none;
+  font-size: 14px;
+}
+.reason-input::placeholder{
+  font-size: 13px;
+  color: #9CA3AF;
+}
+
+.reason-form button{
+  margin-left: 8px;
+  background-color: black;
+  border: none;
+  padding: 5px 8px;
+  border-radius:8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.reason-form button:hover{
+  transform: scale(0.85);
+
+}
+.reason-form img{
+  width: 20px;
+}
+
+input::placeholder {
+  color: rgba(103, 95, 95, 0.5); 
+}
+
+.display-container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.display-container .quote-display{
+  background-color: #2E2E2E; 
+  color: #F8FAFC;            
+  border-radius: 12px;
+  padding: 14px 16px;
+  box-shadow: 2px 2px 3px 2px rgba(0, 0, 0, 0.5);
+  font-family: Verdana;
+  font-size: 17px;
+}
+
+.display-container button {
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  padding-bottom: 1px;
+  border-radius: 12px;
+  margin-left: 10px;
+  cursor: pointer;
+  background-color: transparent;
+  transition: transform 0.2s, background-color 0.2s;
+
+}
+
+.display-container img{
+  width: 15px;
+}
+.display-container button:hover{
+  transform: scale(1.15);
+  background-color: rgb(163, 11, 11);
+
+}
+
+.display-container,
+.display-container .quote-display,
+.display-container button,
+.display-container img{
+  display: none;
+}
+
+.is-entering-word .express-label,
+.is-entering-word .reason-form{
+  display: none;
+}
+
+.is-entering-word .display-container,
+.is-entering-word .display-container .quote-display,
+.is-entering-word .display-container button,
+.is-entering-word .display-container img{
+  display: initial;
+}
+
+
+
+
+
